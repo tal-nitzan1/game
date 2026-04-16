@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<title>mine-game</title>
+
+<audio id="soundNormal" src="click.mp3"></audio>
+<audio id="soundTNT" src="tnt.mp3"></audio>
+<audio id="soundDiamond" src="diamond.mp3"></audio>
+<audio id="errorSound" src="errorSound.mp3"></audio>
+
+<script src="main.js" defer></script>
+
+<div class="main-layout">
+
+  <div class="game-area">
+    <h1>💎 Diamond:<span id="diamondCounter">0</span></h1>
+    <div class="grid">
+      </div>
+  </div>
+
+  <div class="controls-area">
+    <div>
+        <span class="improvmentText">
+            <img src="handicon.svg" alt="Click icon" width="50" height="50">
+            Drill Power
+        </span>
+        <span class="improvmentText">Level:<span id="drillUpgradeLevel">1</span></span>
+        <button id="upgrade-drill-btm" onclick="upgradeDrill()">upgrade:<span id="drillUpgradeCost">1</span>💎</button>
+    </div>
+    <div>
+        <span class="improvmentText">
+            <img src="handicon.svg" alt="Click icon" width="50" height="50">
+            Atomic Bomb
+        </span>
+        <button id="buy-atomic-bomb" onclick="atomicBomb()">Atomic Bomb:100💎</button>
+    </div>
+    
+    
+  </div>
+
+</div>
+
+</body>
+</html>
